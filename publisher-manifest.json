@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "aaa38da82a203d3416a56b94",
+  "owner": "cnkkspst",
+  "repo": "page-e006c22669614a9d45b63b6c",
+  "title": "Badass",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "e006c22669614a9d45b63b6c",
+      "a": "Badass",
+      "b": "机场官网线路发布页",
+      "entity": "Badass",
+      "brand": "Badass",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "bd90d009f87d3d4914a5428467f3b42731fa6f6c4b9917c4f24f94c4bc80f97d",
+      "content": {
+        "primary_entity": "Badass",
+        "keyword1": "Badass",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，面向需要稳定海外线路的用户提供多档订阅方案，覆盖基础浏览、流媒体解锁与游戏专线加速。基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB、5 台设备并含 IPLC 优化；团队版每月 1000GB、20 台设备，适合小团队协作。按年付可享更优价格，订阅后按客户端文档导入配置即可使用。",
+          "AI_HERO_SUBTITLE": "多档订阅，覆盖多设备",
+          "AI_HERO_INTRO": "Badass 提供基础版、旗舰版与团队版三类订阅，按流量、设备数量和线路类型区分。基础版适合个人日常使用，旗舰版增加流媒体解锁与 IPLC 游戏加速，团队版面向多设备协作场景，可按年付获得优惠。",
+          "AI_VISUAL_TITLE": "Badass 订阅方案一览",
+          "AI_HIGHLIGHT_1": "三档套餐，按需挑选",
+          "AI_HIGHLIGHT_2": "设备数量随套餐递增",
+          "AI_HIGHLIGHT_3": "年付价格更划算",
+          "AI_FEATURES_TITLE": "选择要点",
+          "AI_FEATURES_INTRO": "从流量、设备数和线路类型三个角度对比套餐，能更快找到合适档位。",
+          "AI_FEATURE_TITLE_1": "按流量选档位",
+          "AI_FEATURE_TEXT_1": "基础版 100GB、旗舰版 300GB、团队版 1000GB，按每月用量选择可避免浪费。",
+          "AI_FEATURE_TITLE_2": "按设备数匹配",
+          "AI_FEATURE_TEXT_2": "3 台、5 台还是 20 台同时在线，取决于手机、电脑与平板的综合数量。",
+          "AI_FEATURE_TITLE_3": "按线路需求区分",
+          "AI_FEATURE_TEXT_3": "旗舰版含 IPLC 专线优化，适合游戏与低延迟场景，团队版提供 VIP 高带宽节点。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLIENTS_INTRO": "不同系统有对应的客户端，安装后依赖订阅链接完成配置。Windows 与 macOS 可选 Clash Verge、v2rayN 等；Android 用 Clash Meta 或 v2rayNG；iOS 可借助 Shadowrocket、Stash；路由器端可部署 OpenWrt 插件。具体以客户端文档为准。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，含 100GB 与 3 台设备；旗舰版 ¥35/月或 ¥350/年，含 300GB、5 台设备及 IPLC 专线；团队版 ¥85/月或 ¥850/年，含 1000GB、20 台设备与专属客户经理。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_GUIDE_INTRO": "从选套餐到完成订阅导入，按步骤操作即可。",
+          "AI_STEP_TITLE_1": "选定套餐",
+          "AI_STEP_TEXT_1": "根据每月流量和设备数量，在基础版、旗舰版、团队版之间选择，年付更优惠。",
+          "AI_STEP_TITLE_2": "确认适配",
+          "AI_STEP_TEXT_2": "核对设备系统，确认所需客户端是否支持当前线路与订阅格式。",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_STEP_TEXT_3": "在客户端内依照文档添加订阅链接，更新节点后即可使用。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "Badass 套餐之间主要差别是什么？",
+          "AI_FAQ_ANSWER_1": "主要差别在月流量、设备数量和线路类型。基础版 100GB、3 台设备；旗舰版 300GB、5 台设备，含 IPLC 专线与流媒体解锁；团队版 1000GB、20 台设备，含 VIP 高带宽节点。",
+          "AI_FAQ_QUESTION_2": "按年付比按月付便宜多少？",
+          "AI_FAQ_ANSWER_2": "基础版年付 ¥150，相当于每月约 ¥12.5；旗舰版年付 ¥350；团队版年付 ¥850。按年付整体比逐月购买更实惠，适合长期使用。",
+          "AI_FAQ_QUESTION_3": "可以在多台设备上同时使用吗？",
+          "AI_FAQ_ANSWER_3": "每个套餐限定了同时在线设备数量：基础版 3 台、旗舰版 5 台、团队版 20 台。在此范围内可自由切换设备，超出会影响其他设备连接。",
+          "AI_FAQ_QUESTION_4": "订阅如何导入客户端？",
+          "AI_FAQ_ANSWER_4": "在对应客户端中添加订阅链接，更新节点列表后选择节点连接。Windows、macOS、Android、iOS 各有不同客户端，导入方式以各自文档为准。",
+          "AI_FAQ_QUESTION_5": "团队版适合什么场景？",
+          "AI_FAQ_ANSWER_5": "团队版每月 1000GB 流量、支持 20 台设备，并提供 VIP 专属高带宽节点与企业定制路由，适合小型团队或多设备并行使用，还配有专属客户经理。",
+          "AI_CLOSING_TITLE": "选对档位，畅连海外",
+          "AI_CLOSING_TEXT": "根据流量和设备数量选定套餐，年付更省，然后按客户端文档导入订阅即可开始使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "gg71gv.cn",
+    "host": "gg71gv.cn"
+  },
+  "file_hashes": {
+    "index.html": "00fe960ba300b54c33223651147c4aa0f6aaf388b1f8f715c06e6b91cd84bca1",
+    "sitemap.xml": "f1e8f3c9623b36f3d7c20dae16dfaac02185f81acf6d84c0a177652bfa5d57c9",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "02fc4c0142b7ba7344d47abb815b31581cbbd7983fcf60f6bd065d7e6a93bb74",
+    "robots.txt": "4f169370c5c34fe14c3f94daa286aa413b439094c54d19bde22752d9df71d918",
+    "94d3a4775283eddc685461c250456e86.txt": "d818344e626ae59d335f770988aa6e2e960956ec9790dce109861b828a27948c"
+  },
+  "revision": "2f6d87099e962db32e57819cfc7342ca1156c0deb8e3e9882254ba99ef123c3c"
+}
